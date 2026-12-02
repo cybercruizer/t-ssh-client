@@ -21,7 +21,7 @@ Aplikasi **SSH Client** dan **MySQL/MariaDB Client** berbasis TUI (*Terminal Use
 ## Build & Menjalankan
 
 ```bash
-go build -o bin/t-ssh ./cmd/t-ssh
+mv t-ssh ~/.local/bin
 ./bin/t-ssh
 ```
 
