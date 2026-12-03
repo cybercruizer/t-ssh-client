@@ -1,4 +1,4 @@
-# t-ssh
+# t-ssh-client
 
 Aplikasi **SSH Client** dan **MySQL/MariaDB Client** berbasis TUI (*Terminal User Interface*) menggunakan **Golang** dengan dukungan penuh interaksi mouse.
 
@@ -18,11 +18,19 @@ Aplikasi **SSH Client** dan **MySQL/MariaDB Client** berbasis TUI (*Terminal Use
   - **MySQL/MariaDB Client**: Schema Explorer (klik database & tabel), SQL Editor (`Ctrl+R` / `F5` / `[▶ Run Query]`), tabel hasil yang dapat di-scroll dengan mouse wheel, geser kolom (`< Col` / `Col >`), dan `Export CSV`.
 - **Bottom Status Bar**: Menampilkan metrik **PROC (CPU % & Load)**, **RAM**, dan **STORAGE** server remote yang diambil secara periodik menggunakan perintah `top -bn1` (dan `df -kP /`).
 
-## Build & Menjalankan
-
+## Quick Install
 ```bash
-mv t-ssh ~/.local/bin
-./bin/t-ssh
+$git clone https://github.com/cybercruizer/t-ssh-client.git
+```
+```bash
+$cd t-ssh-client
+```
+```bash
+$mv t-ssh ~/.local/bin
+```
+restart terminal
+```bash
+$t-ssh
 ```
 
 ## Shortcut Keyboard
